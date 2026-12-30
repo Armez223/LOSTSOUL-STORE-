@@ -38,4 +38,85 @@ footer {
     background: transparent !important;
 }
 
+/* =================================
+   LOSTSOUL - FULL TRANSPARENT UI
+================================= */
+
+/* Background image */
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+    background-color: transparent !important;
+}
+
+body {
+    background-image: url("../918465%20(1).jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* Main website sections */
+.announcement,
+.header,
+.search-bar,
+.hero,
+.hero-copy,
+.benefits,
+.section,
+.products-section,
+.how,
+footer {
+    background: transparent !important;
+}
+
+/* Cards */
+.hero-image,
+.hero-image-inner,
+.category-card,
+.product-card,
+.product-visual,
+.product-info,
+.benefits > div {
+    background: transparent !important;
+}
+
+/* Remove white backgrounds */
+.container,
+.wrapper,
+.category-grid,
+.product-grid,
+.toolbar {
+    background: transparent !important;
+}
+
+/* Login and register */
+.modal,
+.modal-bg,
+.cart-drawer,
+.drawer-bg {
+    background-color: transparent !important;
+}
+
+/* Inputs */
+input,
+select,
+.modal input {
+    background: rgba(255,255,255,0.08) !important;
+    color: inherit;
+}
+
+/* Keep text visible */
+body {
+    color: #fff;
+}
+
+.hero-copy > p,
+.product-info small,
+footer p {
+    color: #ddd;
+}
+
 
