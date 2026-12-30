@@ -108,3 +108,73 @@ body p,
         backdrop-filter: blur(15px);
     }
 }
+
+/* =================================
+   LOSTSOUL - CHARACTER BACKGROUND
+================================= */
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.10),
+            rgba(0,0,0,0.25)
+        ),
+        url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
+        center 35% / cover fixed no-repeat !important;
+
+    background-color: #080808 !important;
+    color: #fff !important;
+}
+
+/* TRANSPARENT SECTIONS */
+.hero,
+.hero-copy,
+.section,
+.products-section,
+.how,
+footer {
+    background: transparent !important;
+}
+
+/* BLACK GLASS */
+.header,
+.benefits,
+.category-card,
+.product-card,
+.hero-image,
+.modal,
+.cart-drawer {
+    background: rgba(5,5,5,0.42) !important;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255,255,255,0.16);
+}
+
+/* PRODUCT */
+.product-visual {
+    background: rgba(0,0,0,0.25) !important;
+}
+
+/* TEXT */
+body,
+h1, h2, h3,
+.header nav a,
+.logo,
+.logo small {
+    color: white !important;
+}
+
+/* MOBILE */
+@media(max-width:650px) {
+    body {
+        background-attachment: scroll !important;
+        background-position: center 30% !important;
+    }
+}
