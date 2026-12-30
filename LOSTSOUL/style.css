@@ -11,44 +11,42 @@
    LOSTSOUL - BLACK GLASS BACKGROUND
 ================================= */
 
-/* BACKGROUND IMAGE */
-html,
-body {
+
+/* =====================================
+   LOSTSOUL - BLACK GLASS
+===================================== */
+
+/* BACKGROUND */
+html, body {
     min-height: 100%;
     margin: 0;
     background-color: #080808 !important;
 }
 
 body {
-    background-image:
+    background:
         linear-gradient(
-            rgba(0,0,0,0.30),
-            rgba(0,0,0,0.55)
+            rgba(0,0,0,.30),
+            rgba(0,0,0,.50)
         ),
-        url("../background.jpg") !important;
+        url("../background.jpg") center center / cover fixed no-repeat !important;
 
-    background-size: cover !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
-    background-attachment: fixed !important;
-    color: #fff !important;
+    color: white !important;
 }
 
-/* TRANSPARENT MAIN SECTIONS */
+/* TRANSPARENT SECTIONS */
 .hero,
 .hero-copy,
 .benefits,
 .section,
 .products-section,
 .how,
-footer,
-main,
-header {
-    background-color: transparent !important;
-    color: #fff !important;
+footer {
+    background: transparent !important;
+    color: white !important;
 }
 
-/* BLACK GLASS */
+/* GLASS EFFECT */
 .header,
 .category-card,
 .product-card,
@@ -56,44 +54,51 @@ header {
 .benefits,
 .modal,
 .cart-drawer {
-    background: rgba(5,5,5,0.48) !important;
+    background: rgba(8,8,8,.48) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-
-    border: 1px solid rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,.15);
 }
 
-/* GLASS HOVER */
-.category-card:hover,
-.product-card:hover {
-    background: rgba(20,20,20,0.65) !important;
-    border-color: rgba(255,255,255,0.3);
+/* PRODUCT */
+.product-visual {
+    background: rgba(255,255,255,.06) !important;
+}
+
+.product-info h3,
+.product-price-row b {
+    color: white !important;
 }
 
 /* TEXT */
-body,
-h1, h2, h3, p,
+body h1,
+body h2,
+body h3,
+body p,
 .header nav a,
 .logo,
 .logo small,
-.section-title h2,
+.steps strong,
 .benefits strong {
-    color: #fff;
+    color: white;
+}
+
+.hero-copy > p,
+.steps p,
+.benefits small,
+.section-title small {
+    color: #ccc !important;
 }
 
 /* BUTTON */
 .black-btn {
-    background: rgba(255,255,255,0.9) !important;
-    color: #000 !important;
+    background: white !important;
+    color: black !important;
 }
 
-/* INPUT */
-.modal input,
-.toolbar select,
-.search-bar input {
-    background: rgba(255,255,255,0.08) !important;
-    color: white !important;
-    border: 1px solid rgba(255,255,255,0.2) !important;
+/* LOGIN */
+.modal {
+    background: rgba(8,8,8,.85) !important;
 }
 
 /* MOBILE */
@@ -103,7 +108,7 @@ h1, h2, h3, p,
     }
 
     .header nav {
-        background: rgba(5,5,5,0.9) !important;
+        background: rgba(5,5,5,.92) !important;
         backdrop-filter: blur(15px);
     }
 }
