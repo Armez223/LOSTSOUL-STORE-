@@ -16,22 +16,18 @@
    LOSTSOUL - BLACK GLASS
 ===================================== */
 
-/* BACKGROUND */
-html, body {
-    min-height: 100%;
-    margin: 0;
-    background-color: #080808 !important;
-}
-
 body {
-    background:
+    background-image:
         linear-gradient(
-            rgba(0,0,0,.30),
-            rgba(0,0,0,.50)
+            rgba(0,0,0,0.30),
+            rgba(0,0,0,0.50)
         ),
-        url("../background.jpg") center center / cover fixed no-repeat !important;
+        url("../background.jpg");
 
-    color: white !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 /* TRANSPARENT SECTIONS */
