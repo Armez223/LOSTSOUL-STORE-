@@ -5,3 +5,25 @@
 #products {
     display: none !important;
 }
+
+/* LOSTSOUL - Full Website Background */
+html {
+    min-height: 100%;
+    background: #000;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #000 !important;
+    background-image: url("./14808.webp") !important;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Keep background visible through page sections */
+main,
+section {
+    background-color: transparent;
+}
