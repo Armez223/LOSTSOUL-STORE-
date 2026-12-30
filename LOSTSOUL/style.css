@@ -6,7 +6,6 @@
     display: none !important;
 }
 
-/* LOSTSOUL BACKGROUND FIX */
 
 html {
     background: #000 !important;
@@ -24,7 +23,7 @@ body::before {
     position: fixed;
     inset: 0;
     z-index: -1;
-    background-image: url("./918465.webp");
+    background-image: url("./914865%20(1).jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -34,7 +33,7 @@ body::before {
 
 main,
 section {
-    background-color: transparent !important;
+    background: transparent !important;
 }
 
 
