@@ -27,3 +27,27 @@ main,
 section {
     background-color: transparent;
 }
+
+html {
+    background: #000 !important;
+}
+
+body {
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.35)
+        ),
+        url("/918465%20(1).jpg") !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-color: #000 !important;
+}
+
+main,
+section {
+    background: transparent !important;
+}
