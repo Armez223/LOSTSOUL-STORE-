@@ -6,6 +6,37 @@
     display: none !important;
 }
 
+/* LOSTSOUL BACKGROUND FIX */
+
+html {
+    background: #000 !important;
+}
+
+body {
+    background: transparent !important;
+    position: relative;
+    isolation: isolate;
+    color: #fff;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: url("./918465.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.20;
+    pointer-events: none;
+}
+
+main,
+section {
+    background-color: transparent !important;
+}
+
 
 
 
