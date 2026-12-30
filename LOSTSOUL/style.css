@@ -7,8 +7,11 @@
 }
 
 
-/* LOSTSOUL BACKGROUND */
+/* =================================
+   LOSTSOUL - BLACK GLASS BACKGROUND
+================================= */
 
+/* BACKGROUND IMAGE */
 html,
 body {
     min-height: 100%;
@@ -20,12 +23,87 @@ body {
     background-image:
         linear-gradient(
             rgba(0,0,0,0.30),
-            rgba(0,0,0,0.60)
+            rgba(0,0,0,0.55)
         ),
-        url("./background.jpg") !important;
+        url("../background.jpg") !important;
 
     background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
     background-attachment: fixed !important;
+    color: #fff !important;
+}
+
+/* TRANSPARENT MAIN SECTIONS */
+.hero,
+.hero-copy,
+.benefits,
+.section,
+.products-section,
+.how,
+footer,
+main,
+header {
+    background-color: transparent !important;
+    color: #fff !important;
+}
+
+/* BLACK GLASS */
+.header,
+.category-card,
+.product-card,
+.hero-image,
+.benefits,
+.modal,
+.cart-drawer {
+    background: rgba(5,5,5,0.48) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* GLASS HOVER */
+.category-card:hover,
+.product-card:hover {
+    background: rgba(20,20,20,0.65) !important;
+    border-color: rgba(255,255,255,0.3);
+}
+
+/* TEXT */
+body,
+h1, h2, h3, p,
+.header nav a,
+.logo,
+.logo small,
+.section-title h2,
+.benefits strong {
+    color: #fff;
+}
+
+/* BUTTON */
+.black-btn {
+    background: rgba(255,255,255,0.9) !important;
+    color: #000 !important;
+}
+
+/* INPUT */
+.modal input,
+.toolbar select,
+.search-bar input {
+    background: rgba(255,255,255,0.08) !important;
+    color: white !important;
+    border: 1px solid rgba(255,255,255,0.2) !important;
+}
+
+/* MOBILE */
+@media(max-width:650px) {
+    body {
+        background-attachment: scroll !important;
+    }
+
+    .header nav {
+        background: rgba(5,5,5,0.9) !important;
+        backdrop-filter: blur(15px);
+    }
 }
