@@ -30,7 +30,44 @@ body {
     background-attachment: fixed;
 }
 
-/* TRANSPARENT SECTIONS */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --glass: rgba(5,5,5,.48);
+    --line: rgba(255,255,255,.16);
+}
+
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #080808 !important;
+}
+
+body {
+    color: #fff !important;
+    font-family: 'Kanit', sans-serif;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.12),
+            rgba(0,0,0,.30)
+        ),
+        url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
+        center center / cover fixed no-repeat !important;
+}
+
+/* HIDE DEMO */
+#categories,
+#products {
+    display: none !important;
+}
+
+/* TRANSPARENT MAIN */
+.announcement,
+.header,
+.search-bar,
 .hero,
 .hero-copy,
 .benefits,
@@ -38,45 +75,61 @@ body {
 .products-section,
 .how,
 footer {
-    background: transparent !important;
+    background-color: transparent !important;
     color: white !important;
 }
 
-/* GLASS EFFECT */
+/* GLASS PANELS */
 .header,
+.benefits,
 .category-card,
 .product-card,
 .hero-image,
-.benefits,
 .modal,
 .cart-drawer {
-    background: rgba(8,8,8,.48) !important;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,.15);
+    background: var(--glass) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--line) !important;
+}
+
+/* KEEP CHARACTER VISIBLE */
+.hero-image-inner {
+    background: rgba(0,0,0,.15) !important;
+}
+
+.hero-typography {
+    color: white !important;
+}
+
+/* CATEGORY */
+.category-card {
+    color: white !important;
+}
+
+.category-card:after {
+    border-color: rgba(255,255,255,.2);
 }
 
 /* PRODUCT */
 .product-visual {
-    background: rgba(255,255,255,.06) !important;
+    background: rgba(0,0,0,.18) !important;
 }
 
 .product-info h3,
-.product-price-row b {
+.product-price-row b,
+.product-info small {
     color: white !important;
 }
 
 /* TEXT */
-body h1,
-body h2,
-body h3,
-body p,
+h1, h2, h3, p,
 .header nav a,
 .logo,
 .logo small,
 .steps strong,
 .benefits strong {
-    color: white;
+    color: white !important;
 }
 
 .hero-copy > p,
@@ -90,91 +143,39 @@ body p,
 .black-btn {
     background: white !important;
     color: black !important;
+    border-color: white !important;
 }
 
 /* LOGIN */
-.modal {
-    background: rgba(8,8,8,.85) !important;
+.modal-bg,
+.drawer-bg {
+    background: rgba(0,0,0,.65) !important;
+    backdrop-filter: blur(8px);
+}
+
+.modal input {
+    background: rgba(255,255,255,.08) !important;
+    color: white !important;
+    border: 1px solid var(--line) !important;
+}
+
+/* CART */
+.qty button {
+    background: rgba(255,255,255,.1) !important;
+    color: white !important;
+    border-color: var(--line) !important;
 }
 
 /* MOBILE */
 @media(max-width:650px) {
     body {
         background-attachment: scroll !important;
+        background-position: center center !important;
     }
 
     .header nav {
-        background: rgba(5,5,5,.92) !important;
-        backdrop-filter: blur(15px);
+        background: rgba(5,5,5,.94) !important;
+        backdrop-filter: blur(12px);
     }
 }
 
-/* =================================
-   LOSTSOUL - CHARACTER BACKGROUND
-================================= */
-
-html, body {
-    min-height: 100%;
-    margin: 0;
-}
-
-body {
-    background:
-        linear-gradient(
-            rgba(0,0,0,0.10),
-            rgba(0,0,0,0.25)
-        ),
-        url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
-        center 35% / cover fixed no-repeat !important;
-
-    background-color: #080808 !important;
-    color: #fff !important;
-}
-
-/* TRANSPARENT SECTIONS */
-.hero,
-.hero-copy,
-.section,
-.products-section,
-.how,
-footer {
-    background: transparent !important;
-}
-
-/* BLACK GLASS */
-.header,
-.benefits,
-.category-card,
-.product-card,
-.hero-image,
-.modal,
-.cart-drawer {
-    background: rgba(5,5,5,0.42) !important;
-
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-
-    border: 1px solid rgba(255,255,255,0.16);
-}
-
-/* PRODUCT */
-.product-visual {
-    background: rgba(0,0,0,0.25) !important;
-}
-
-/* TEXT */
-body,
-h1, h2, h3,
-.header nav a,
-.logo,
-.logo small {
-    color: white !important;
-}
-
-/* MOBILE */
-@media(max-width:650px) {
-    body {
-        background-attachment: scroll !important;
-        background-position: center 30% !important;
-    }
-}
