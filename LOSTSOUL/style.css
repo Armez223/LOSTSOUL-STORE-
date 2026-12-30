@@ -15,7 +15,7 @@ body {
 }
 
 body {
-    background-image: url("./918465%20(1).jpg");
+    <img src="./918465%20(1).jpg" alt="LOSTSOUL">
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
