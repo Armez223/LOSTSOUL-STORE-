@@ -120,3 +120,52 @@ footer p {
 }
 
 
+/* LOSTSOUL - FIX WHITE BACKGROUND */
+
+html,
+body {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Main sections */
+.announcement,
+.header,
+.search-bar,
+.hero,
+.benefits,
+.section,
+.products-section,
+.how,
+footer {
+    background: transparent !important;
+}
+
+/* Cards */
+.hero-image,
+.hero-image-inner,
+.category-card,
+.cat-two,
+.cat-three,
+.product-card,
+.product-visual,
+.product-info {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Keep buttons visible */
+.black-btn,
+.filter.active,
+.product-tag {
+    background: #080808 !important;
+    color: white !important;
+}
+
+/* Glass effect */
+.modal,
+.cart-drawer {
+    background: rgba(10, 10, 10, 0.75) !important;
+    backdrop-filter: blur(15px);
+}
+
