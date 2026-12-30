@@ -56,3 +56,46 @@ body::before {
     pointer-events: none;
     z-index: -1;
 }
+
+/* LOSTSOUL DARK TRANSPARENT THEME */
+
+body {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+/* Background image */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("./14808.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.20;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Make text readable */
+body h1,
+body h2,
+body h3,
+body p,
+body span,
+body label {
+    color: #fff;
+}
+
+/* Transparent sections */
+section,
+main {
+    background: transparent !important;
+}
+
+/* Keep navigation visible */
+header {
+    background: rgba(0,0,0,0.75) !important;
+    color: #fff !important;
+}
