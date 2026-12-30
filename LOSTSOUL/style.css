@@ -6,50 +6,26 @@
     display: none !important;
 }
 
+/* LOSTSOUL BACKGROUND TEST */
 
-/* ===== LOSTSOUL BACKGROUND ===== */
-
-html {
+html,
+body {
     min-height: 100%;
-    background: #000 !important;
+    background-color: #111 !important;
 }
 
 body {
-    min-height: 100vh !important;
-    background: transparent !important;
-    position: relative;
-}
-
-/* Background image layer */
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.35),
-            rgba(0, 0, 0, 0.35)
-        ),
-        url("/918465%20(1).jpg");
+    background-image: url("./918465%20(1).jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 1;
-    z-index: 0;
-    pointer-events: none;
+    background-attachment: fixed;
 }
 
-/* Website content above background */
-body > * {
-    position: relative;
-    z-index: 1;
-}
-
-/* Transparent sections */
+header,
 main,
-section,
-article {
-    background: transparent !important;
+section {
+    background-color: transparent !important;
 }
+
+
