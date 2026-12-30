@@ -6,24 +6,28 @@
     display: none !important;
 }
 
-/* LOSTSOUL - Full Website Background */
+
+/* LOSTSOUL Transparent Background */
+
 html {
-    min-height: 100%;
     background: #000;
 }
 
 body {
-    min-height: 100vh;
-    background-color: #000 !important;
-    background-image: url("./14808.webp") !important;
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    position: relative;
+    isolation: isolate;
+    background: transparent !important;
 }
 
-/* Keep background visible through page sections */
-main,
-section {
-    background-color: transparent;
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("./14808.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.20;
+    pointer-events: none;
+    z-index: -1;
 }
