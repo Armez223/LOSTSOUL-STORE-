@@ -31,3 +31,28 @@ body::before {
     pointer-events: none;
     z-index: -1;
 }
+
+/* LOSTSOUL Transparent Background */
+
+html {
+    background: #000;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+    background: transparent !important;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("./14808.webp");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.20;
+    pointer-events: none;
+    z-index: -1;
+}
