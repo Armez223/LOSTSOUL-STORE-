@@ -6,26 +6,36 @@
     display: none !important;
 }
 
-/* LOSTSOUL BACKGROUND TEST */
+
+/* LOSTSOUL TRANSPARENT BACKGROUND */
 
 html,
 body {
     min-height: 100%;
-    background-color: #111 !important;
+    margin: 0;
+    background: transparent !important;
 }
 
 body {
-    <img src="./918465%20(1).jpg" alt="LOSTSOUL">
+    background-image: url("./918465%20(1).jpg") !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
+/* ทำให้ทุกส่วนโปร่งใส */
 header,
 main,
-section {
-    background-color: transparent !important;
+section,
+footer {
+    background: transparent !important;
+}
+
+/* ลดสีพื้นหลังของกล่องต่าง ๆ */
+.container,
+.wrapper {
+    background: transparent !important;
 }
 
 
