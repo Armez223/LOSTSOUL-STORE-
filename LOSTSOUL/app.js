@@ -19,6 +19,44 @@ let cart=JSON.parse(localStorage.getItem("lostsoul_cart_v2")||"[]"),filter="all"
 const $=id=>document.getElementById(id);
 const baht=n=>"฿"+n.toLocaleString("th-TH");
 function renderProducts() {
+// ระบบเลือกหมวดหมู่สินค้า
+document.querySelectorAll("[data-filter]").forEach(button => {
+  button.addEventListener("click", () => {
+    filter = button.dataset.filter;
+
+    document.querySelectorAll("[data-filter]").forEach(btn => {
+      btn.classList.toggle("active", btn === button);
+    });
+
+    renderProducts();
+  });
+});
+
+// ระบบเลือกหมวดหมู่จากการ์ดหน้าแรก
+document.querySelectorAll("[data-category]").forEach(button => {
+  button.addEventListener("click", () => {
+    filter = button.dataset.category;
+
+    document.querySelectorAll("[data-filter]").forEach(btn => {
+      btn.classList.toggle(
+        "active",
+        btn.dataset.filter === filter
+      );
+    });
+
+    renderProducts();
+    document.getElementById("products").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+
+// ระบบเรียงราคา
+$("sortSelect").addEventListener("change", renderProducts);
+
+// แสดงสินค้าตอนเปิดเว็บไซต์
+renderProducts();
+
   let list = products.filter(p =>
     (filter === "all" || p.cat === filter) &&
     p.name.toLowerCase().includes(query.toLowerCase())
