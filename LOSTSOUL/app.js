@@ -1,4 +1,3 @@
-
 /* =========================================
    LOSTSOUL STORE - COMPLETE APP.JS
    ========================================= */
@@ -199,7 +198,7 @@ function renderProducts() {
 
   if (resultCount) {
     resultCount.textContent =
-      `พบสินค้า ${list.length} รายการ`;
+      พบสินค้า ${list.length} รายการ;
   }
 
   productGrid.innerHTML = list.map(product => `
@@ -210,7 +209,7 @@ function renderProducts() {
 
         ${
           product.tag
-            ? `<span class="product-tag">${product.tag}</span>`
+            ? <span class="product-tag">${product.tag}</span>
             : ""
         }
 
@@ -222,7 +221,7 @@ function renderProducts() {
                 class="product-image"
                 onerror="this.style.display='none'"
               >`
-            : `<span>${product.art}</span>`
+            : <span>${product.art}</span>
         }
 
       </div>
@@ -603,11 +602,11 @@ if (checkout) {
       total += subtotal;
 
       message +=
-        `${product.name} x ${item.quantity} = ${baht(subtotal)}\n`;
+        ${product.name} x ${item.quantity} = ${baht(subtotal)}\n;
 
     });
 
-    message += `\nยอดรวมทั้งหมด: ${baht(total)}`;
+    message += \nยอดรวมทั้งหมด: ${baht(total)};
 
     const email = "hello@lostsoul.store";
 
@@ -855,7 +854,7 @@ function updateAccountButton() {
       currentUser.email;
 
     button.innerHTML =
-      `♙ <span>${name}</span>`;
+      ♙ <span>${name}</span>;
 
   } else {
 
