@@ -1,43 +1,86 @@
-/* =========================================
-   LOSTSOUL STORE - FIXED BLACK GLASS STYLE
-========================================= */
 
+/* =====================================
+   LOSTSOUL - BLACK GLASS THEME
+   Background Image + Glass UI
+===================================== */
+
+/* GLOBAL */
 * {
     box-sizing: border-box;
 }
 
-:root {
-    --glass: rgba(5,5,5,.48);
-    --line: rgba(255,255,255,.16);
-}
-
-html, body {
-    margin: 0;
+html,
+body {
     min-height: 100%;
-    background: #080808;
+    margin: 0;
+    background: #080808 !important;
 }
 
 body {
     color: #fff !important;
-    font-family: 'Kanit', sans-serif;
-    background:
-        linear-gradient(rgba(0,0,0,.12),rgba(0,0,0,.30)),
-        url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
-        center center / cover fixed no-repeat !important;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.35),
+            rgba(0,0,0,0.65)
+        ),
+        url("./918465%20(1).jpg") !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
 }
 
-/* SHOW CATEGORIES AND PRODUCTS */
-#categories,
-#products {
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+/* GLASS COLORS */
+:root {
+    --glass: rgba(10,10,10,0.55);
+    --glass-dark: rgba(0,0,0,0.75);
+    --glass-border: rgba(255,255,255,0.13);
+    --white-text: #fff;
+    --gray-text: #c0c0c0;
 }
 
-/* TRANSPARENT SECTIONS */
-.announcement,
-.header,
-.search-bar,
+/* TOP ANNOUNCEMENT */
+.announcement {
+    background: rgba(0,0,0,0.75) !important;
+    color: white !important;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+/* HEADER */
+.header {
+    background: rgba(5,5,5,0.65) !important;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--glass-border) !important;
+    color: white !important;
+}
+
+.header nav a,
+.logo,
+.logo small,
+.head-icon {
+    color: white !important;
+}
+
+.logo-mark {
+    border-color: white !important;
+}
+
+/* SEARCH */
+.search-bar {
+    background: rgba(0,0,0,0.65) !important;
+    border-color: var(--glass-border) !important;
+}
+
+.search-bar input,
+.toolbar select {
+    background: rgba(255,255,255,0.08) !important;
+    color: white !important;
+    border: 1px solid var(--glass-border) !important;
+}
+
+/* MAIN SECTIONS */
 .hero,
 .hero-copy,
 .benefits,
@@ -45,126 +88,219 @@ body {
 .products-section,
 .how,
 footer {
-    background-color: transparent !important;
+    background: transparent !important;
     color: white !important;
 }
 
-/* BLACK GLASS */
-.header,
-.benefits,
+/* HERO IMAGE */
+.hero-image {
+    background: rgba(0,0,0,0.35) !important;
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+}
+
+.hero-image-inner {
+    background: rgba(255,255,255,0.06) !important;
+}
+
+.hero-typography {
+    color: white !important;
+}
+
+/* CATEGORY GLASS */
 .category-card,
-.product-card,
-.hero-image,
-.modal,
-.cart-drawer {
-    background: var(--glass) !important;
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border: 1px solid var(--line) !important;
+.cat-two,
+.cat-three {
+    background: rgba(0,0,0,0.48) !important;
+    color: white !important;
+    border: 1px solid var(--glass-border) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    transition: 0.3s ease;
 }
 
-/* CATEGORY */
-.category-card {
-    color: white !important;
+.category-card:hover {
+    background: rgba(255,255,255,0.12) !important;
+    transform: translateY(-4px);
 }
 
 .category-card:after {
-    border-color: rgba(255,255,255,.2);
+    border-color: rgba(255,255,255,0.2) !important;
 }
 
-/* PRODUCT GRID */
-#productGrid {
-    display: grid !important;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 20px;
-    visibility: visible !important;
-    opacity: 1 !important;
+/* PRODUCT GLASS */
+.products-section {
+    background: rgba(0,0,0,0.20) !important;
 }
 
 .product-card {
-    display: block !important;
+    background: rgba(0,0,0,0.58) !important;
+    border: 1px solid var(--glass-border) !important;
     color: white !important;
-    min-width: 0;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    background: rgba(20,20,20,0.78) !important;
+    border-color: rgba(255,255,255,0.3) !important;
+    transform: translateY(-3px);
 }
 
 .product-visual {
-    background: rgba(0,0,0,.18) !important;
-    overflow: hidden;
+    background: rgba(255,255,255,0.06) !important;
 }
 
-.product-image {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    padding: 8px;
-    position: relative;
-    z-index: 1;
+.product-visual:before {
+    border-color: rgba(255,255,255,0.2) !important;
 }
 
+.product-visual span,
 .product-info h3,
-.product-price-row b,
-.product-info small {
+.product-price-row b {
     color: white !important;
 }
 
+.product-info small {
+    color: #aaa !important;
+}
+
+/* FILTERS */
+.filter {
+    background: rgba(0,0,0,0.55) !important;
+    color: white !important;
+    border: 1px solid var(--glass-border) !important;
+}
+
+.filter.active,
+.filter:hover {
+    background: white !important;
+    color: black !important;
+}
+
+.add {
+    background: rgba(255,255,255,0.1) !important;
+    color: white !important;
+    border-color: var(--glass-border) !important;
+}
+
 /* TEXT */
-h1,h2,h3,p,
-.header nav a,
-.logo,
-.logo small,
+.hero-copy > p:not(.kicker),
+.steps p,
+.benefits small,
+.section-title small,
+.how small,
+footer p {
+    color: var(--gray-text) !important;
+}
+
+.section-title h2,
+.how h2,
 .steps strong,
 .benefits strong {
     color: white !important;
 }
 
-.hero-copy > p,
-.steps p,
-.benefits small,
-.section-title small {
-    color: #ccc !important;
-}
-
-/* BUTTON */
+/* BUTTONS */
 .black-btn {
     background: white !important;
     color: black !important;
     border-color: white !important;
 }
 
-/* LOGIN */
+.black-btn:hover {
+    background: transparent !important;
+    color: white !important;
+}
+
+/* REGISTER / LOGIN */
 .modal-bg,
 .drawer-bg {
-    background: rgba(0,0,0,.65) !important;
+    background: rgba(0,0,0,0.65) !important;
     backdrop-filter: blur(8px);
 }
 
-.modal input {
-    background: rgba(255,255,255,.08) !important;
+.modal {
+    background: rgba(12,12,12,0.88) !important;
     color: white !important;
-    border: 1px solid var(--line) !important;
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+}
+
+.modal h2,
+.modal label,
+.modal .tab.active {
+    color: white !important;
+}
+
+.modal .sub,
+.modal .fine {
+    color: #aaa !important;
+}
+
+.modal input {
+    background: rgba(255,255,255,0.08) !important;
+    color: white !important;
+    border: 1px solid var(--glass-border) !important;
+}
+
+.modal input::placeholder {
+    color: #999;
+}
+
+.tabs {
+    border-color: var(--glass-border) !important;
+}
+
+.tab {
+    color: #aaa !important;
 }
 
 /* CART */
-.qty button {
-    background: rgba(255,255,255,.1) !important;
+.cart-drawer {
+    background: rgba(10,10,10,0.92) !important;
     color: white !important;
-    border-color: var(--line) !important;
+    border-left: 1px solid var(--glass-border);
+    backdrop-filter: blur(22px);
 }
 
-/* MOBILE */
+.drawer-head,
+.cart-row,
+.drawer-total {
+    border-color: var(--glass-border) !important;
+}
+
+.cart-drawer h2,
+.cart-row,
+.drawer-total {
+    color: white !important;
+}
+
+.qty button {
+    background: rgba(255,255,255,0.1) !important;
+    color: white !important;
+    border-color: var(--glass-border) !important;
+}
+
+/* FOOTER */
+footer {
+    border-color: var(--glass-border) !important;
+}
+
+/* MOBILE MENU */
 @media(max-width:650px) {
-    body {
-        background-attachment: scroll !important;
-        background-position: center center !important;
-    }
-
     .header nav {
-        background: rgba(5,5,5,.94) !important;
-        backdrop-filter: blur(12px);
+        background: rgba(5,5,5,0.95) !important;
+        backdrop-filter: blur(20px);
+        border-color: var(--glass-border) !important;
     }
+}
 
-    #productGrid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
-        gap: 10px;
-    }
+/* TOAST */
+.toast {
+    background: rgba(0,0,0,0.9) !important;
+    color: white !important;
+    border: 1px solid var(--glass-border);
 }
