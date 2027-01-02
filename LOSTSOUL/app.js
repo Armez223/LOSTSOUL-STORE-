@@ -42,11 +42,9 @@ function renderProducts(){
       <div class="product-visual">
         ${p.tag ? `<span class="product-tag">${p.tag}</span>` : ""}
         ${
-          p.image
-          ? `<img src="${p.image}" alt="${p.name}" class="product-image">`
-          : `<span>${p.art}</span>`
-        }
-      </div>
+         ${p.image
+? `<img src="${p.image}" alt="${p.name}" class="product-image">`
+: `<span>${p.art}</span>`}
 
       <div class="product-info">
         <small>${p.code}</small>
