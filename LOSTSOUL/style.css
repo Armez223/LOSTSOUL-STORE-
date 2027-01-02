@@ -1,20 +1,15 @@
-
-/* =========================================
-   LOSTSOUL STORE - BLACK GLASS THEME
-   FIX: SHOW CATEGORIES & PRODUCTS
-========================================= */
+/* LOSTSOUL STORE - FIXED STYLE */
 
 * {
     box-sizing: border-box;
 }
 
 :root {
-    --glass: rgba(5, 5, 5, .48);
-    --line: rgba(255, 255, 255, .16);
+    --glass: rgba(5,5,5,.48);
+    --line: rgba(255,255,255,.16);
 }
 
-html,
-body {
+html, body {
     margin: 0;
     min-height: 100%;
     background: #080808;
@@ -24,35 +19,35 @@ body {
     color: #fff !important;
     font-family: 'Kanit', sans-serif;
     background:
-        linear-gradient(rgba(0,0,0,.12), rgba(0,0,0,.30)),
+        linear-gradient(rgba(0,0,0,.12),rgba(0,0,0,.30)),
         url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
         center center / cover fixed no-repeat !important;
 }
 
-/* SHOW CATEGORIES AND PRODUCTS */
+/* SHOW ALL SECTIONS */
 #categories,
-#products,
-.products-section,
-.section {
+#products {
     display: block !important;
     visibility: visible !important;
     opacity: 1 !important;
 }
 
-/* TRANSPARENT MAIN */
+/* TRANSPARENT BACKGROUND */
 .announcement,
 .header,
 .search-bar,
 .hero,
 .hero-copy,
 .benefits,
+.section,
+.products-section,
 .how,
 footer {
     background-color: transparent !important;
     color: white !important;
 }
 
-/* GLASS PANELS */
+/* GLASS EFFECT */
 .header,
 .benefits,
 .category-card,
@@ -66,29 +61,18 @@ footer {
     border: 1px solid var(--line) !important;
 }
 
-/* HERO */
-.hero-image-inner {
-    background: rgba(0,0,0,.15) !important;
-}
-
-.hero-typography {
-    color: white !important;
-}
-
 /* CATEGORY */
 .category-card {
     color: white !important;
-    visibility: visible !important;
 }
 
 /* PRODUCT GRID */
-#productGrid,
-.product-grid {
+#productGrid {
     display: grid !important;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
     visibility: visible !important;
     opacity: 1 !important;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
 }
 
 .product-card {
@@ -107,8 +91,6 @@ footer {
     height: 100%;
     object-fit: contain;
     padding: 8px;
-    position: relative;
-    z-index: 1;
 }
 
 .product-info h3,
@@ -118,10 +100,7 @@ footer {
 }
 
 /* TEXT */
-h1,
-h2,
-h3,
-p,
+h1,h2,h3,p,
 .header nav a,
 .logo,
 .logo small,
@@ -144,7 +123,7 @@ p,
     border-color: white !important;
 }
 
-/* LOGIN */
+/* MODAL */
 .modal-bg,
 .drawer-bg {
     background: rgba(0,0,0,.65) !important;
@@ -168,7 +147,6 @@ p,
 @media(max-width:650px) {
     body {
         background-attachment: scroll !important;
-        background-position: center center !important;
     }
 
     .header nav {
@@ -176,9 +154,8 @@ p,
         backdrop-filter: blur(12px);
     }
 
-    #productGrid,
-    .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    #productGrid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
         gap: 10px;
     }
 }
