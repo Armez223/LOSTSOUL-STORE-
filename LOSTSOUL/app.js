@@ -6,8 +6,7 @@ const sb=supabaseReady?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_K
 const products=[
 {id:1,name:"LOSTSOUL Signature Tee",cat:"fashion",price:490,code:"LS / 001",art:"LS",tag:"NEW"},
 {id:2,name:"Essential Black Cap",cat:"accessory",price:350,code:"AC / 002",art:"✳",tag:""},
-{id:9,name:"PLAYBOOK 2K27",cat:"digital",price:129,code:"DG / 009",art:"PLAYBOOK",tag:"NEW",image:"https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/products/playbook-2k27.webp"}
-];
+{id:9,name:"PLAYBOOK 2K27",cat:"digital",price:129,code:"DG / 009",art:"PLAYBOOK",tag:"NEW",image:"https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/LOSTSOUL/products/playbook-2k27.webp"}
 {id:4,name:"Oversized Logo Hoodie",cat:"fashion",price:890,code:"LS / 004",art:"LOST",tag:"NEW"},
 {id:5,name:"Minimal Silver Chain",cat:"accessory",price:290,code:"AC / 005",art:"∞",tag:""},
 {id:6,name:"Creator Preset Pack",cat:"digital",price:199,code:"DG / 006",art:"✦",tag:""},
