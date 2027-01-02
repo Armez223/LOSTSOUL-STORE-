@@ -22,15 +22,15 @@ const products = [
   {id:7, name:"Monochrome Graphic Tee", cat:"fashion", price:550, code:"LS / 007", art:"SOUL", tag:""},
   {id:8, name:"Everyday Tote Bag", cat:"accessory", price:220, code:"AC / 008", art:"◈", tag:""},
   {
-    id:9,
-    name:"PLAYBOOK 2K27",
-    cat:"digital",
-    price:129,
-    code:"DG / 009",
-    art:"PLAYBOOK",
-    tag:"NEW",
-    image:"https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/products/playbook-2k27.webp"
-  }
+  id: 9,
+  name: "PLAYBOOK 2K27",
+  cat: "digital",
+  price: 129,
+  code: "DG / 009",
+  art: "PLAYBOOK",
+  tag: "NEW",
+  image: "https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/products/playbook-2k27.webp"
+}
 ];
 
 // STATE
