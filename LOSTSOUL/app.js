@@ -59,5 +59,3 @@ function renderProducts() {
         </div>
       </div>
     </article>
-  `).join("") || "<p>ไม่พบสินค้าที่ค้นหา</p>";
-}
