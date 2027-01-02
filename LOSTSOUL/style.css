@@ -1,886 +1,187 @@
+*{box-sizing:border-box} :root{--black:#080808;--white:#fff;--soft:#f5f5f5;--line:#e7e7e7;--gray:#777}body{margin:0;color:#111;background:#fff;font-family:'Kanit',sans-serif;font-weight:300}a{text-decoration:none;color:inherit}button,input,select{font:inherit}.announcement{height:31px;background:#080808;color:#fff;text-align:center;font-size:10px;letter-spacing:1.3px;padding:6px}.announcement span{padding:0 12px;color:#aaa}.header{height:84px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:25px;background:#fff;position:sticky;top:0;z-index:10}.logo{display:flex;align-items:center;gap:9px;font:700 21px 'Prompt';letter-spacing:-1px;line-height:1}.logo-light{font-weight:300}.logo small{display:block;font:500 8px 'Prompt';letter-spacing:2px;margin-top:5px;color:#777}.logo-mark{width:36px;height:36px;border:1px solid #111;display:grid;place-items:center;font:600 22px 'Prompt'}.header nav{display:flex;gap:30px;font-size:13px}.header nav a:hover{opacity:.5}.head-actions{display:flex;gap:18px;align-items:center}.head-icon{background:none;border:0;cursor:pointer;font-size:13px;white-space:nowrap}.head-icon:first-child{font-size:25px}.head-icon b{background:#111;color:#fff;border-radius:50%;font-size:10px;padding:2px 6px}.mobile-menu{display:none;background:none;border:0;font-size:22px}.search-bar{display:none;padding:15px 6%;border-bottom:1px solid var(--line)}.search-bar.show{display:flex}.search-bar input{flex:1;border:1px solid #ddd;padding:12px}.search-bar button{background:#111;color:#fff;border:0;padding:0 20px}.hero{padding:45px 6%;display:grid;grid-template-columns:1fr 1.05fr;gap:5%;min-height:490px;align-items:center}.hero-copy{padding:35px 0}.kicker,.section-title small,.how small{font:600 10px 'Prompt';letter-spacing:2px}.hero h1{font:700 clamp(52px,6.3vw,88px)/.98 'Prompt';letter-spacing:-5px;margin:20px 0}.hero h1 span{font-weight:300}.hero-copy>p:not(.kicker){font-size:14px;color:#666;line-height:1.9;margin-bottom:27px}.black-btn{display:inline-flex;justify-content:space-between;align-items:center;gap:35px;padding:14px 21px;background:#080808;color:white;border:1px solid #080808;font-size:12px;cursor:pointer;transition:.2s}.black-btn:hover{background:#fff;color:#111}.hero-image{height:395px;background:#ececec;padding:13px}.hero-image-inner{height:100%;position:relative;background:linear-gradient(135deg,#f6f6f6,#d9d9d9);overflow:hidden;display:flex;align-items:center;justify-content:center}.hero-image-inner:before,.hero-image-inner:after{content:"";position:absolute;border:1px solid #aaa;border-radius:50%;width:360px;height:360px}.hero-image-inner:after{width:280px;height:280px}.hero-typography{font:700 clamp(65px,9vw,125px)/.78 'Prompt';letter-spacing:-9px;z-index:1;text-align:center;color:#111}.hero-typography span{font-weight:300}.hero-stamp{position:absolute;top:24px;left:25px;font:600 11px/1.3 'Prompt';letter-spacing:2px;z-index:2}.hero-bottom{position:absolute;bottom:20px;right:22px;font:9px 'Prompt';letter-spacing:2px;z-index:2}.benefits{margin:0 6%;border-block:1px solid var(--line);padding:23px 3%;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.benefits>div{display:flex;align-items:center;gap:14px}.benefits>div>b{font:500 22px 'Prompt';color:#aaa}.benefits strong,.benefits small{display:block}.benefits strong{font-size:13px;font-weight:500}.benefits small{font-size:10px;color:#888}.section{padding:85px 6%}.section-title{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.section-title small,.how small{color:#777}.section-title h2,.how h2{font-size:30px;font-weight:500;margin:8px 0 0}.section-title>a,.result-count{font-size:11px;color:#777}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.category-card{height:210px;text-align:left;padding:22px;border:0;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;color:#111;background:#eee;position:relative;overflow:hidden}.category-card:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #bbb;border-radius:50%;right:-35px;top:25px;transition:.3s}.category-card:hover:after{transform:scale(1.2)}.cat-two{background:#dcdcdc}.cat-three{background:#f2f2f2}.category-card span{font:10px 'Prompt';letter-spacing:1.5px;z-index:1}.category-card strong{font-size:27px;font-weight:500;z-index:1}.category-card i{font-style:normal;font-size:11px;z-index:1}.products-section{background:#f8f8f8}.toolbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}.filters{display:flex;gap:8px}.filter{border:1px solid #ddd;background:white;padding:8px 17px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:#111;color:white;border-color:#111}.toolbar select{border:1px solid #ddd;background:#fff;padding:8px 12px;font-size:11px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.product-card{background:white;border:1px solid #eee;min-width:0}.product-visual{height:220px;background:#eee;display:grid;place-items:center;position:relative;overflow:hidden}.product-visual:before{content:"";position:absolute;width:135px;height:135px;border:1px solid #c4c4c4;border-radius:50%}.product-visual span{font:600 43px 'Prompt';z-index:1}.product-tag{position:absolute;top:12px;left:12px;background:#111;color:white;padding:4px 8px;font:9px 'Prompt';z-index:2}.product-info{padding:14px}.product-info small{color:#888;font-size:9px}.product-info h3{font-size:13px;font-weight:400;margin:6px 0 12px}.product-price-row{display:flex;align-items:center;justify-content:space-between}.product-price-row b{font:600 14px 'Prompt'}.add{width:31px;height:31px;border:1px solid #111;background:#fff;cursor:pointer}.add:hover{background:#111;color:#fff}.how{display:grid;grid-template-columns:.8fr 1.2fr;gap:8%;align-items:start}.how h2{font-size:34px;line-height:1.35}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.steps article{border-top:1px solid #111;padding-top:16px}.steps b{font:500 22px 'Prompt';color:#aaa;display:block;margin-bottom:22px}.steps strong{font-size:14px;font-weight:500}.steps p{font-size:11px;color:#888;line-height:1.7}footer{border-top:1px solid var(--line);padding:30px 6%;display:flex;align-items:center;justify-content:space-between}footer p,footer>a:last-child{font-size:10px;color:#777}.modal-bg,.drawer-bg{position:fixed;inset:0;background:#0008;z-index:30;display:none;align-items:center;justify-content:center;padding:20px}.modal-bg.show{display:flex}.modal{width:min(440px,100%);background:#fff;padding:38px;position:relative}.x{background:none;border:0;font-size:26px;cursor:pointer}.modal>.x{position:absolute;right:13px;top:8px}.modal h2{font-size:27px;font-weight:500;margin:8px 0}.sub,.fine{font-size:11px;color:#888}.tabs{display:flex;gap:20px;border-bottom:1px solid #eee;margin:25px 0}.tab{border:0;background:none;padding:0 0 12px;cursor:pointer;color:#888}.tab.active{border-bottom:2px solid #111;color:#111}.modal label{display:block;font-size:11px;margin:14px 0}.modal input{display:block;width:100%;padding:12px;border:1px solid #ddd;margin-top:7px}.wide{width:100%;justify-content:center;margin-top:15px}.hide{display:none!important}.message{font-size:11px;min-height:18px}.drawer-bg.show{display:block}.cart-drawer{position:fixed;z-index:31;right:0;top:0;height:100%;width:min(400px,100%);background:#fff;padding:24px;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column}.cart-drawer.show{transform:translateX(0)}.drawer-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee}.drawer-head h2{font-size:20px;font-weight:500}.cart-items{flex:1;overflow:auto}.cart-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding:15px 0;font-size:12px}.cart-row small{display:block;color:#888}.qty{display:flex;gap:8px;align-items:center}.qty button{border:1px solid #ddd;background:#fff;width:24px;height:24px;cursor:pointer}.drawer-total{display:flex;justify-content:space-between;border-top:1px solid #ddd;padding:18px 0}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#111;color:#fff;padding:12px 20px;z-index:60;font-size:12px;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}@media(max-width:850px){.header{padding:0 4%;gap:12px}.header nav{gap:14px}.head-actions{gap:9px}.account span{display:none}.hero{padding-inline:5%}.hero-image{height:330px}.product-grid{grid-template-columns:repeat(3,1fr)}.section{padding:65px 5%}}@media(max-width:650px){.announcement{font-size:8px}.header{height:68px}.mobile-menu{display:block}.header nav{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:20px 6%;border-bottom:1px solid #ddd;flex-direction:column}.header nav.open{display:flex}.logo{font-size:18px}.head-actions{margin-left:auto}.head-icon{font-size:11px}.hero{grid-template-columns:1fr;padding:30px 5% 45px;gap:25px}.hero-copy{padding:10px 0}.hero h1{font-size:62px}.hero-image{height:270px}.benefits{margin:0 5%;grid-template-columns:1fr;gap:14px;padding:18px 2%}.benefits>div>b{font-size:18px}.section-title h2{font-size:24px}.category-grid{grid-template-columns:1fr}.category-card{height:145px}.toolbar{align-items:flex-start;gap:12px;flex-direction:column}.product-grid{grid-template-columns:repeat(2,1fr);gap:10px}.product-visual{height:160px}.product-visual span{font-size:34px}.product-info{padding:10px}.product-info h3{font-size:12px}.filters{flex-wrap:wrap}.filter{padding:7px 11px}.how{grid-template-columns:1fr;gap:30px}.steps{grid-template-columns:1fr;gap:12px}.steps article{display:grid;grid-template-columns:45px 1fr;column-gap:10px}.steps b{grid-row:span 2;margin:0}.steps p{margin:5px 0}footer{flex-wrap:wrap;gap:15px}footer p{order:3;width:100%}}
 
-/* =========================================
-   LOSTSOUL STORE - COMPLETE APP.JS
-   ========================================= */
-
-// 1. SUPABASE CONFIGURATION
-
-const SUPABASE_URL = "https://bfrcjfyiznbxtntmwkuq.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_USTEshxFfwWfL8bP8Ep1qQ_ncdXBxni";
-
-let sb = null;
-
-try {
-  if (window.supabase) {
-    sb = window.supabase.createClient(
-      SUPABASE_URL,
-      SUPABASE_ANON_KEY
-    );
-  }
-} catch (error) {
-  console.error("Supabase Error:", error);
+/* LOSTSOUL - Hide demo categories and products */
+#categories {
+    display: none !important;
 }
 
 
-// 2. PRODUCT DATABASE
-
-const products = [
-  {
-    id: 1,
-    name: "LOSTSOUL Signature Tee",
-    cat: "fashion",
-    price: 490,
-    code: "LS / 001",
-    art: "LS",
-    tag: "NEW"
-  },
-  {
-    id: 2,
-    name: "Essential Black Cap",
-    cat: "accessory",
-    price: 350,
-    code: "AC / 002",
-    art: "✳",
-    tag: ""
-  },
-  {
-    id: 3,
-    name: "Digital Wallpaper Pack",
-    cat: "digital",
-    price: 129,
-    code: "DG / 003",
-    art: "01",
-    tag: "HOT"
-  },
-  {
-    id: 4,
-    name: "Oversized Logo Hoodie",
-    cat: "fashion",
-    price: 890,
-    code: "LS / 004",
-    art: "LOST",
-    tag: "NEW"
-  },
-  {
-    id: 5,
-    name: "Minimal Silver Chain",
-    cat: "accessory",
-    price: 290,
-    code: "AC / 005",
-    art: "∞",
-    tag: ""
-  },
-  {
-    id: 6,
-    name: "Creator Preset Pack",
-    cat: "digital",
-    price: 199,
-    code: "DG / 006",
-    art: "✦",
-    tag: ""
-  },
-  {
-    id: 7,
-    name: "Monochrome Graphic Tee",
-    cat: "fashion",
-    price: 550,
-    code: "LS / 007",
-    art: "SOUL",
-    tag: ""
-  },
-  {
-    id: 8,
-    name: "Everyday Tote Bag",
-    cat: "accessory",
-    price: 220,
-    code: "AC / 008",
-    art: "◈",
-    tag: ""
-  },
-  {
-    id: 9,
-    name: "PLAYBOOK 2K27",
-    cat: "digital",
-    price: 129,
-    code: "DG / 009",
-    art: "PLAYBOOK",
-    tag: "NEW",
-    image: "https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/products/playbook-2k27.webp"
-  }
-];
+/* =================================
+   LOSTSOUL - BLACK GLASS BACKGROUND
+================================= */
 
 
-// 3. GLOBAL VARIABLES
+/* =====================================
+   LOSTSOUL - BLACK GLASS
+===================================== */
 
-const $ = id => document.getElementById(id);
+body {
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.30),
+            rgba(0,0,0,0.50)
+        ),
+        url("../oneday.jpg");
 
-const baht = number =>
-  "฿" + Number(number).toLocaleString("th-TH");
-
-let filter = "all";
-let query = "";
-let authMode = "login";
-let currentUser = null;
-
-let cart = [];
-
-try {
-  const savedCart = JSON.parse(
-    localStorage.getItem("lostsoul_cart_v2") || "[]"
-  );
-
-  cart = Array.isArray(savedCart) ? savedCart : [];
-} catch (error) {
-  cart = [];
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 
-// 4. TOAST MESSAGE
-
-function showToast(message) {
-  const toast = $("toast");
-
-  if (!toast) return;
-
-  toast.textContent = message;
-  toast.classList.add("show");
-
-  setTimeout(() => {
-    toast.classList.remove("show");
-  }, 2500);
+* {
+    box-sizing: border-box;
 }
 
-
-// 5. SAVE CART
-
-function saveCart() {
-  localStorage.setItem(
-    "lostsoul_cart_v2",
-    JSON.stringify(cart)
-  );
+:root {
+    --glass: rgba(5,5,5,.48);
+    --line: rgba(255,255,255,.16);
 }
 
-
-// 6. RENDER PRODUCTS
-
-function renderProducts() {
-
-  const productGrid = $("productGrid");
-  const resultCount = $("resultCount");
-
-  if (!productGrid) {
-    console.error("ไม่พบ productGrid");
-    return;
-  }
-
-  let list = products.filter(product => {
-
-    const categoryMatch =
-      filter === "all" || product.cat === filter;
-
-    const searchMatch =
-      product.name.toLowerCase().includes(
-        query.toLowerCase()
-      );
-
-    return categoryMatch && searchMatch;
-  });
-
-  const sortSelect = $("sortSelect");
-  const sort = sortSelect ? sortSelect.value : "default";
-
-  if (sort === "low") {
-    list.sort((a, b) => a.price - b.price);
-  }
-
-  if (sort === "high") {
-    list.sort((a, b) => b.price - a.price);
-  }
-
-  if (resultCount) {
-    resultCount.textContent =
-      `พบสินค้า ${list.length} รายการ`;
-  }
-
-  productGrid.innerHTML = list.map(product => `
-
-    <article class="product-card">
-
-      <div class="product-visual">
-
-        ${
-          product.tag
-            ? `<span class="product-tag">${product.tag}</span>`
-            : ""
-        }
-
-        ${
-          product.image
-            ? `<img
-                src="${product.image}"
-                alt="${product.name}"
-                class="product-image"
-                onerror="this.style.display='none'"
-              >`
-            : `<span>${product.art}</span>`
-        }
-
-      </div>
-
-      <div class="product-info">
-
-        <small>${product.code}</small>
-
-        <h3>${product.name}</h3>
-
-        <div class="product-price-row">
-
-          <b>${baht(product.price)}</b>
-
-          <button
-            class="add"
-            type="button"
-            data-add="${product.id}"
-          >＋</button>
-
-        </div>
-
-      </div>
-
-    </article>
-
-  `).join("") || "<p>ไม่พบสินค้าที่ค้นหา</p>";
+html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #080808 !important;
 }
 
+body {
+    color: #fff !important;
+    font-family: 'Kanit', sans-serif;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.12),
+            rgba(0,0,0,.30)
+        ),
+        url("https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/background.jpg")
+        center center / cover fixed no-repeat !important;
+}
 
-// 7. CATEGORY FILTER
+/* HIDE DEMO */
+#categories,
+#products {
+    display: none !important;
+}
 
-document.querySelectorAll("[data-filter]").forEach(button => {
+/* TRANSPARENT MAIN */
+.announcement,
+.header,
+.search-bar,
+.hero,
+.hero-copy,
+.benefits,
+.section,
+.products-section,
+.how,
+footer {
+    background-color: transparent !important;
+    color: white !important;
+}
 
-  button.addEventListener("click", () => {
+/* GLASS PANELS */
+.header,
+.benefits,
+.category-card,
+.product-card,
+.hero-image,
+.modal,
+.cart-drawer {
+    background: var(--glass) !important;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--line) !important;
+}
 
-    filter = button.dataset.filter;
+/* KEEP CHARACTER VISIBLE */
+.hero-image-inner {
+    background: rgba(0,0,0,.15) !important;
+}
 
-    document.querySelectorAll("[data-filter]").forEach(btn => {
-      btn.classList.toggle("active", btn === button);
-    });
+.hero-typography {
+    color: white !important;
+}
 
-    renderProducts();
+/* CATEGORY */
+.category-card {
+    color: white !important;
+}
 
-  });
+.category-card:after {
+    border-color: rgba(255,255,255,.2);
+}
 
-});
+/* PRODUCT */
+.product-visual {
+    background: rgba(0,0,0,.18) !important;
+}
 
+.product-info h3,
+.product-price-row b,
+.product-info small {
+    color: white !important;
+}
 
-// 8. HOME CATEGORY BUTTONS
+/* TEXT */
+h1, h2, h3, p,
+.header nav a,
+.logo,
+.logo small,
+.steps strong,
+.benefits strong {
+    color: white !important;
+}
 
-document.querySelectorAll("[data-category]").forEach(button => {
+.hero-copy > p,
+.steps p,
+.benefits small,
+.section-title small {
+    color: #ccc !important;
+}
 
-  button.addEventListener("click", () => {
+/* BUTTON */
+.black-btn {
+    background: white !important;
+    color: black !important;
+    border-color: white !important;
+}
 
-    filter = button.dataset.category;
+/* LOGIN */
+.modal-bg,
+.drawer-bg {
+    background: rgba(0,0,0,.65) !important;
+    backdrop-filter: blur(8px);
+}
 
-    document.querySelectorAll("[data-filter]").forEach(btn => {
-      btn.classList.toggle(
-        "active",
-        btn.dataset.filter === filter
-      );
-    });
+.modal input {
+    background: rgba(255,255,255,.08) !important;
+    color: white !important;
+    border: 1px solid var(--line) !important;
+}
 
-    renderProducts();
+/* CART */
+.qty button {
+    background: rgba(255,255,255,.1) !important;
+    color: white !important;
+    border-color: var(--line) !important;
+}
 
-    const section = $("products");
-
-    if (section) {
-      section.scrollIntoView({
-        behavior: "smooth"
-      });
+/* MOBILE */
+@media(max-width:650px) {
+    body {
+        background-attachment: scroll !important;
+        background-position: center center !important;
     }
 
-  });
-
-});
-
-
-// 9. SEARCH SYSTEM
-
-const searchInput = $("searchInput");
-
-if (searchInput) {
-
-  searchInput.addEventListener("input", () => {
-
-    query = searchInput.value.trim();
-
-    renderProducts();
-
-  });
-
-}
-
-const searchGo = $("searchGo");
-
-if (searchGo) {
-
-  searchGo.addEventListener("click", () => {
-
-    query = searchInput ? searchInput.value.trim() : "";
-
-    renderProducts();
-
-    $("products")?.scrollIntoView({
-      behavior: "smooth"
-    });
-
-  });
-
-}
-
-const searchToggle = $("searchToggle");
-
-if (searchToggle) {
-
-  searchToggle.addEventListener("click", () => {
-
-    $("searchBar")?.classList.toggle("show");
-
-    searchInput?.focus();
-
-  });
-
-}
-
-
-// 10. SORT PRODUCTS
-
-const sortSelect = $("sortSelect");
-
-if (sortSelect) {
-
-  sortSelect.addEventListener("change", renderProducts);
-
-}
-
-
-// 11. ADD PRODUCT TO CART
-
-const productGrid = $("productGrid");
-
-if (productGrid) {
-
-  productGrid.addEventListener("click", event => {
-
-    const button = event.target.closest("[data-add]");
-
-    if (!button) return;
-
-    const id = Number(button.dataset.add);
-
-    const product = products.find(item => item.id === id);
-
-    if (!product) return;
-
-    const existing = cart.find(item => item.id === id);
-
-    if (existing) {
-      existing.quantity += 1;
-    } else {
-      cart.push({
-        id: product.id,
-        quantity: 1
-      });
+    .header nav {
+        background: rgba(5,5,5,.94) !important;
+        backdrop-filter: blur(12px);
     }
-
-    saveCart();
-    renderCart();
-
-    showToast("เพิ่มสินค้าในตะกร้าแล้ว");
-
-  });
-
 }
-
-
-// 12. RENDER CART
-
-function renderCart() {
-
-  const cartItems = $("cartItems");
-  const cartCount = $("cartCount");
-  const cartTotal = $("cartTotal");
-
-  let total = 0;
-  let count = 0;
-
-  cart = cart.filter(item =>
-    products.some(product => product.id === item.id)
-  );
-
-  if (cartItems) {
-
-    cartItems.innerHTML = cart.map(item => {
-
-      const product = products.find(
-        p => p.id === item.id
-      );
-
-      if (!product) return "";
-
-      const subtotal = product.price * item.quantity;
-
-      total += subtotal;
-      count += item.quantity;
-
-      return `
-
-        <div class="cart-item">
-
-          <div class="cart-item-info">
-
-            <strong>${product.name}</strong>
-
-            <small>${baht(product.price)}</small>
-
-          </div>
-
-          <div class="cart-item-actions">
-
-            <button
-              type="button"
-              data-cart-action="minus"
-              data-id="${product.id}"
-            >−</button>
-
-            <span>${item.quantity}</span>
-
-            <button
-              type="button"
-              data-cart-action="plus"
-              data-id="${product.id}"
-            >＋</button>
-
-            <button
-              type="button"
-              data-cart-action="remove"
-              data-id="${product.id}"
-            >×</button>
-
-          </div>
-
-          <b>${baht(subtotal)}</b>
-
-        </div>
-
-      `;
-
-    }).join("") || "<p>ยังไม่มีสินค้าในตะกร้า</p>";
-
-  } else {
-
-    cart.forEach(item => {
-
-      const product = products.find(
-        p => p.id === item.id
-      );
-
-      if (product) {
-        total += product.price * item.quantity;
-        count += item.quantity;
-      }
-
-    });
-
-  }
-
-  if (cartCount) {
-    cartCount.textContent = count;
-  }
-
-  if (cartTotal) {
-    cartTotal.textContent = baht(total);
-  }
-
-  saveCart();
-
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+    position: relative;
+    z-index: 1;
 }
-
-
-// 13. CART BUTTON ACTIONS
-
-const cartItems = $("cartItems");
-
-if (cartItems) {
-
-  cartItems.addEventListener("click", event => {
-
-    const button = event.target.closest("[data-cart-action]");
-
-    if (!button) return;
-
-    const id = Number(button.dataset.id);
-    const action = button.dataset.cartAction;
-
-    const item = cart.find(p => p.id === id);
-
-    if (!item) return;
-
-    if (action === "plus") {
-      item.quantity++;
-    }
-
-    if (action === "minus") {
-      item.quantity--;
-
-      if (item.quantity <= 0) {
-        cart = cart.filter(p => p.id !== id);
-      }
-    }
-
-    if (action === "remove") {
-      cart = cart.filter(p => p.id !== id);
-    }
-
-    saveCart();
-    renderCart();
-
-  });
-
-}
-
-
-// 14. OPEN AND CLOSE CART
-
-const cartBtn = $("cartBtn");
-
-if (cartBtn) {
-
-  cartBtn.addEventListener("click", () => {
-
-    $("cartDrawer")?.classList.add("open");
-    $("drawerBg")?.classList.add("show");
-
-  });
-
-}
-
-function closeCart() {
-
-  $("cartDrawer")?.classList.remove("open");
-  $("drawerBg")?.classList.remove("show");
-
-}
-
-$("closeCart")?.addEventListener("click", closeCart);
-$("drawerBg")?.addEventListener("click", closeCart);
-
-
-// 15. CHECKOUT
-
-const checkout = $("checkout");
-
-if (checkout) {
-
-  checkout.addEventListener("click", () => {
-
-    if (cart.length === 0) {
-      showToast("กรุณาเลือกสินค้าก่อน");
-      return;
-    }
-
-    let message = "รายการสั่งซื้อ LOSTSOUL\n\n";
-    let total = 0;
-
-    cart.forEach(item => {
-
-      const product = products.find(
-        p => p.id === item.id
-      );
-
-      if (!product) return;
-
-      const subtotal = product.price * item.quantity;
-
-      total += subtotal;
-
-      message +=
-        `${product.name} x ${item.quantity} = ${baht(subtotal)}\n`;
-
-    });
-
-    message += `\nยอดรวมทั้งหมด: ${baht(total)}`;
-
-    const email = "hello@lostsoul.store";
-
-    window.location.href =
-      "mailto:" + email +
-      "?subject=" + encodeURIComponent("คำสั่งซื้อ LOSTSOUL") +
-      "&body=" + encodeURIComponent(message);
-
-  });
-
-}
-
-
-// 16. OPEN SEARCH / MOBILE MENU
-
-$("mobileMenu")?.addEventListener("click", () => {
-  $("nav")?.classList.toggle("show");
-});
-
-$("nav")?.querySelectorAll("a").forEach(link => {
-
-  link.addEventListener("click", () => {
-    $("nav")?.classList.remove("show");
-  });
-
-});
-
-
-// 17. AUTH MODAL
-
-function openAuth() {
-
-  $("authModal")?.classList.add("show");
-
-}
-
-function closeAuth() {
-
-  $("authModal")?.classList.remove("show");
-
-}
-
-$("accountBtn")?.addEventListener("click", async () => {
-
-  if (currentUser) {
-
-    const confirmLogout = confirm(
-      "ต้องการออกจากระบบหรือไม่?"
-    );
-
-    if (confirmLogout && sb) {
-      await sb.auth.signOut();
-      showToast("ออกจากระบบแล้ว");
-    }
-
-    return;
-  }
-
-  openAuth();
-
-});
-
-document.querySelectorAll("[data-close]").forEach(button => {
-
-  button.addEventListener("click", () => {
-
-    const target = $(button.dataset.close);
-
-    target?.classList.remove("show");
-
-  });
-
-});
-
-
-// 18. LOGIN / SIGNUP TABS
-
-function setAuthMode(mode) {
-
-  authMode = mode;
-
-  const signup = mode === "signup";
-
-  $("authTitle").textContent =
-    signup ? "สมัครสมาชิก" : "เข้าสู่ระบบ";
-
-  $("authSub").textContent =
-    signup
-      ? "สร้างบัญชี LOSTSOUL ของคุณ"
-      : "เข้าสู่ระบบเพื่อใช้งานบัญชีสมาชิก";
-
-  $("authSubmit").textContent =
-    signup ? "สมัครสมาชิก →" : "เข้าสู่ระบบ →";
-
-  $("nameWrap")?.classList.toggle("hide", !signup);
-
-  document.querySelectorAll("[data-mode]").forEach(button => {
-    button.classList.toggle(
-      "active",
-      button.dataset.mode === mode
-    );
-  });
-
-}
-
-document.querySelectorAll("[data-mode]").forEach(button => {
-
-  button.addEventListener("click", () => {
-    setAuthMode(button.dataset.mode);
-  });
-
-});
-
-
-// 19. SUPABASE AUTHENTICATION
-
-const authForm = $("authForm");
-
-if (authForm) {
-
-  authForm.addEventListener("submit", async event => {
-
-    event.preventDefault();
-
-    if (!sb) {
-      $("authMsg").textContent =
-        "ไม่สามารถเชื่อมต่อระบบสมาชิกได้";
-      return;
-    }
-
-    const email = $("email").value.trim();
-    const password = $("password").value;
-    const displayName = $("displayName")?.value.trim() || "";
-
-    const submitButton = $("authSubmit");
-
-    submitButton.disabled = true;
-    submitButton.textContent = "กำลังดำเนินการ...";
-
-    try {
-
-      let result;
-
-      if (authMode === "signup") {
-
-        result = await sb.auth.signUp({
-          email,
-          password,
-          options: {
-            data: {
-              display_name: displayName
-            }
-          }
-        });
-
-      } else {
-
-        result = await sb.auth.signInWithPassword({
-          email,
-          password
-        });
-
-      }
-
-      if (result.error) {
-        throw result.error;
-      }
-
-      if (authMode === "signup" && !result.data.session) {
-
-        $("authMsg").textContent =
-          "สมัครสำเร็จ กรุณาตรวจสอบอีเมลเพื่อยืนยันบัญชี";
-
-      } else {
-
-        $("authMsg").textContent =
-          "เข้าสู่ระบบสำเร็จ";
-
-        closeAuth();
-        showToast("ยินดีต้อนรับสู่ LOSTSOUL");
-
-      }
-
-    } catch (error) {
-
-      $("authMsg").textContent =
-        error.message || "เกิดข้อผิดพลาด";
-
-    } finally {
-
-      submitButton.disabled = false;
-
-      submitButton.textContent =
-        authMode === "signup"
-          ? "สมัครสมาชิก →"
-          : "เข้าสู่ระบบ →";
-
-    }
-
-  });
-
-}
-
-
-// 20. UPDATE USER SESSION
-
-async function checkUser() {
-
-  if (!sb) return;
-
-  try {
-
-    const { data } = await sb.auth.getSession();
-
-    currentUser = data.session?.user || null;
-
-    updateAccountButton();
-
-    sb.auth.onAuthStateChange((_event, session) => {
-
-      currentUser = session?.user || null;
-
-      updateAccountButton();
-
-    });
-
-  } catch (error) {
-
-    console.error("Auth Session Error:", error);
-
-  }
-
-}
-
-function updateAccountButton() {
-
-  const button = $("accountBtn");
-
-  if (!button) return;
-
-  if (currentUser) {
-
-    const name =
-      currentUser.user_metadata?.display_name ||
-      currentUser.email;
-
-    button.innerHTML =
-      `♙ <span>${name}</span>`;
-
-  } else {
-
-    button.innerHTML =
-      "♙ <span>บัญชี</span>";
-
-  }
-
-}
-
-
-// 21. INITIALIZE WEBSITE
-
-function initLostsoul() {
-
-  renderProducts();
-
-  renderCart();
-
-  checkUser();
-
-  setAuthMode("login");
-
-  console.log("LOSTSOUL STORE READY");
-
-}
-
-initLostsoul();
