@@ -20,7 +20,8 @@ const $=id=>document.getElementById(id);
 const baht=n=>"฿"+n.toLocaleString("th-TH");
 
 
-function renderProducts(){
+
+function renderProducts() {
   let list = products.filter(p =>
     (filter === "all" || p.cat === filter) &&
     p.name.toLowerCase().includes(query.toLowerCase())
@@ -28,23 +29,26 @@ function renderProducts(){
 
   const sort = $("sortSelect").value;
 
-  if(sort === "low")
-    list.sort((a,b) => a.price - b.price);
+  if (sort === "low") {
+    list.sort((a, b) => a.price - b.price);
+  }
 
-  if(sort === "high")
-    list.sort((a,b) => b.price - a.price);
+  if (sort === "high") {
+    list.sort((a, b) => b.price - a.price);
+  }
 
-  $("resultCount").textContent =
-    `พบสินค้า ${list.length} รายการ`;
+  $("resultCount").textContent = `พบสินค้า ${list.length} รายการ`;
 
   $("productGrid").innerHTML = list.map(p => `
     <article class="product-card">
       <div class="product-visual">
         ${p.tag ? `<span class="product-tag">${p.tag}</span>` : ""}
         ${
-         ${p.image
-? `<img src="${p.image}" alt="${p.name}" class="product-image">`
-: `<span>${p.art}</span>`}
+          p.image
+            ? `<img src="${p.image}" alt="${p.name}" class="product-image">`
+            : `<span>${p.art}</span>`
+        }
+      </div>
 
       <div class="product-info">
         <small>${p.code}</small>
@@ -56,7 +60,4 @@ function renderProducts(){
       </div>
     </article>
   `).join("") || "<p>ไม่พบสินค้าที่ค้นหา</p>";
-}
-
-  `).join("")||"<p>ไม่พบสินค้าที่ค้นหา</p>";
 }
