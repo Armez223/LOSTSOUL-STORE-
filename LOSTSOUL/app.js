@@ -47,7 +47,7 @@ function renderProducts() {
         }
       </div>
 
-      <div class="product-info">
+        <div class="product-info">
         <small>${p.code}</small>
         <h3>${p.name}</h3>
         <div class="product-price-row">
@@ -58,3 +58,5 @@ function renderProducts() {
     </article>
   `).join("") || "<p>ไม่พบสินค้าที่ค้นหา</p>";
 }
+
+renderProducts();
