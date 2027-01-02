@@ -12,8 +12,7 @@ const products=[
 {id:6,name:"Creator Preset Pack",cat:"digital",price:199,code:"DG / 006",art:"✦",tag:""},
 {id:7,name:"Monochrome Graphic Tee",cat:"fashion",price:550,code:"LS / 007",art:"SOUL",tag:""},
 {id:8,name:"Everyday Tote Bag",cat:"accessory",price:220,code:"AC / 008",art:"◇",tag:""},
-{id:9,name:"PLAYBOOK 2K27",cat:"digital",price:129,code:"DG / 009",art:"PLAYBOOK",tag:"NEW"}
-];
+{id:9,name:"PLAYBOOK 2K27",cat:"digital",price:129,code:"DG / 009",art:"PLAYBOOK",tag:"NEW",image:"https://raw.githubusercontent.com/Armez223/LOSTSOUL-STORE-/main/LOSTSOUL/products/playbook-2k27.webp"}
 let cart=JSON.parse(localStorage.getItem("lostsoul_cart_v2")||"[]"),filter="all",query="";
 const $=id=>document.getElementById(id),baht=n=>"฿"+n.toLocaleString("th-TH");
 function renderProducts(){
