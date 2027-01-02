@@ -44,12 +44,7 @@ function renderProducts(){
  `).join("")||"<p>ไม่พบสินค้าที่ค้นหา</p>";
 }
 
- let list=products.filter(p=>(filter==="all"||p.cat===filter)&&p.name.toLowerCase().includes(query.toLowerCase()));
- const sort=$("sortSelect").value;if(sort==="low")list.sort((a,b)=>a.price-b.price);if(sort==="high")list.sort((a,b)=>b.price-a.price);
- $("resultCount").textContent=`พบสินค้า ${list.length} รายการ`;
-${p.image ? `<img src="${p.image}" alt="${p.name}" class="product-image">` : `<span>${p.art}</span>`}
-? `<img src="${p.image}" alt="${p.name}" class="product-image">`
-: `<span>${p.art}</span>`}
+ 
 function renderCart(){let count=cart.reduce((a,b)=>a+b.qty,0),total=cart.reduce((a,b)=>a+b.price*b.qty,0);$("cartCount").textContent=count;$("cartTotal").textContent=baht(total);$("cartItems").innerHTML=cart.length?cart.map(p=>`<div class="cart-row"><div>${p.name}<small>${baht(p.price)} / ชิ้น</small></div><div class="qty"><button data-qty="${p.id}" data-d="-1">−</button>${p.qty}<button data-qty="${p.id}" data-d="1">＋</button></div></div>`).join(""):'<p class="sub">ยังไม่มีสินค้าในตะกร้า</p>'}
 function save(){localStorage.setItem("lostsoul_cart_v2",JSON.stringify(cart));renderCart()}
 function toast(s){$("toast").textContent=s;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2200)}
