@@ -19,62 +19,35 @@ let cart=JSON.parse(localStorage.getItem("lostsoul_cart_v2")||"[]"),filter="all"
 const $=id=>document.getElementById(id);
 const baht=n=>"฿"+n.toLocaleString("th-TH");
 
+
 function renderProducts(){
-  let list=products.filter(p=>
-    (filter==="all"||p.cat===filter)&&
+  let list = products.filter(p =>
+    (filter === "all" || p.cat === filter) &&
     p.name.toLowerCase().includes(query.toLowerCase())
   );
 
-  const sort=$("sortSelect").value;
-  if(sort==="low")list.sort((a,b)=>a.price-b.price);
-  if(sort==="high")list.sort((a,b)=>b.price-a.price);
+  const sort = $("sortSelect").value;
 
-  $("resultCount").textContent=`พบสินค้า ${list.length} รายการ`;
+  if(sort === "low")
+    list.sort((a,b) => a.price - b.price);
 
-  $("productGrid").innerHTML=list.map(p=>`
+  if(sort === "high")
+    list.sort((a,b) => b.price - a.price);
+
+  $("resultCount").textContent =
+    `พบสินค้า ${list.length} รายการ`;
+
+  $("productGrid").innerHTML = list.map(p => `
     <article class="product-card">
       <div class="product-visual">
-        ${p.tag?`<span class="product-tag">${p.tag}</span>`:""}
-        ${p.image
+        ${p.tag ? `<span class="product-tag">${p.tag}</span>` : ""}
+        ${
+          p.image
           ? `<img src="${p.image}" alt="${p.name}" class="product-image">`
           : `<span>${p.art}</span>`
         }
       </div>
-      <div class="product-info">
-        <small>${p.code}</small>
-        <h3>${p.name}</h3>
-        <div class="product-price-row">
-          <b>${baht(p.price)}</b>
-          <button class="add" data-add="${p.id}" aria-label="เพิ่มลงตะกร้า">＋</button>
-        </div>
-      </div>
-    </article>
-  `).join("")||"<p>ไม่พบสินค้าที่ค้นหา</p>";
-}
 
-
- 
-function renderProducts(){
-  let list=products.filter(p=>
-    (filter==="all"||p.cat===filter)&&
-    p.name.toLowerCase().includes(query.toLowerCase())
-  );
-
-  const sort=$("sortSelect").value;
-  if(sort==="low")list.sort((a,b)=>a.price-b.price);
-  if(sort==="high")list.sort((a,b)=>b.price-a.price);
-
-  $("resultCount").textContent=`พบสินค้า ${list.length} รายการ`;
-
-  $("productGrid").innerHTML=list.map(p=>`
-    <article class="product-card">
-      <div class="product-visual">
-        ${p.tag?`<span class="product-tag">${p.tag}</span>`:""}
-        ${p.image
-          ? `<img src="${p.image}" alt="${p.name}" class="product-image">`
-          : `<span>${p.art}</span>`
-        }
-      </div>
       <div class="product-info">
         <small>${p.code}</small>
         <h3>${p.name}</h3>
@@ -84,5 +57,8 @@ function renderProducts(){
         </div>
       </div>
     </article>
+  `).join("") || "<p>ไม่พบสินค้าที่ค้นหา</p>";
+}
+
   `).join("")||"<p>ไม่พบสินค้าที่ค้นหา</p>";
 }
