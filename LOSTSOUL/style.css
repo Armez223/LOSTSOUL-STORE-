@@ -1,6 +1,6 @@
 
 /* LOSTSOUL - Hide demo categories and products */
-#categories {
+ {
     display: none !important;
 }
 
@@ -58,7 +58,7 @@ body {
 
 /* HIDE DEMO */
 #categories,
-#products {
+ {
     display: none !important;
 }
 
