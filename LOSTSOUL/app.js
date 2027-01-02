@@ -16,7 +16,9 @@ const products=[
 let cart=JSON.parse(localStorage.getItem("lostsoul_cart_v2")||"[]"),filter="all",query="";
 const $=id=>document.getElementById(id),baht=n=>"฿"+n.toLocaleString("th-TH");
 
-function renderProducts(){
+${p.image
+? `<img src="${p.image}" alt="${p.name}" class="product-image">`
+: `<span>${p.art}</span>`}
  let list=products.filter(p=>(filter==="all"||p.cat===filter)&&p.name.toLowerCase().includes(query.toLowerCase()));
  const sort=$("sortSelect").value;
  if(sort==="low")list.sort((a,b)=>a.price-b.price);
