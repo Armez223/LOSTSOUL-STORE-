@@ -18,9 +18,6 @@ const products=[
 let cart=JSON.parse(localStorage.getItem("lostsoul_cart_v2")||"[]"),filter="all",query="";
 const $=id=>document.getElementById(id);
 const baht=n=>"฿"+n.toLocaleString("th-TH");
-
-
-
 function renderProducts() {
   let list = products.filter(p =>
     (filter === "all" || p.cat === filter) &&
