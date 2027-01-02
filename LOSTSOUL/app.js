@@ -1,6 +1,6 @@
 // ใส่ Supabase Project URL และ anon/public key เพื่อเปิดระบบสมาชิก
-const SUPABASE_URL="PASTE_SUPABASE_URL";
-const SUPABASE_ANON_KEY="PASTE_SUPABASE_ANON_KEY";
+const SUPABASE_URL="https://bfrcjfyiznbxtntmwkuq.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_USTEshxFfwWfL8bP8Ep1qQ_ncdXBxni";
 const supabaseReady=window.supabase&&SUPABASE_URL.startsWith("https://")&&!SUPABASE_URL.includes("PASTE_")&&!SUPABASE_ANON_KEY.includes("PASTE_");
 const sb=supabaseReady?window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 const products=[
